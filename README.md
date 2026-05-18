@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,11,18,24&height=220&section=header&text=💻%20C%2B%2B%20Console%20Mastery&fontSize=55&fontAlignY=38&desc=Advanced%20Terminal-Based%20Applications%20%7C%20Algorithms%20%26%20Data%20Structures&descSize=18&descAlignY=58&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,11,18,24&height=220&section=header&text=Console%20Mastery&fontSize=55&fontAlignY=38&desc=Advanced%20Terminal-Based%20C%2B%2B%20Applications&descSize=18&descAlignY=58&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <br/>
 
